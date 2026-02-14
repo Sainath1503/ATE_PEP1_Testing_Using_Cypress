@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "noEmit": true,
+    "lib": ["es6", "dom"],
+    "target": "es6",
+    "moduleResolution": "node",
+    "module": "commonjs",
+    "types": ["cypress", "node"]
+  },
+  "include": [
+    "**/*.ts",
+    "../node_modules/cypress"
+  ]
+}
